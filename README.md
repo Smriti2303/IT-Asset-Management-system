@@ -86,3 +86,12 @@ Employees can submit complaints related to their assigned assets, while admins c
 Admins can view detailed reports and data related to asset allocations, purchases, and complaints.
 Contributing
 If you'd like to contribute, feel free to fork this repository and submit a pull request. Please make sure your changes align with the project objectives and maintain high coding standards.
+
+
+## Interactive acceptance walkthrough
+
+[Open the live workbench](https://smriti2303.github.io/smriti-portfolio/demos/lab/?project=assets) · [Run the portfolio's live QA checks](https://smriti2303.github.io/smriti-portfolio/qa/index.html)
+
+Bulk-register equipment using a validated CSV, block duplicate IDs, allocate/release equipment, and export inventory and lifecycle events.
+
+The browser workbench uses synthetic data and simulates the listed workflows; it does not connect to production services or perform real transactions. Run `node --test workbench/test.cjs` to verify the shared local data-processing engine.
