@@ -62,7 +62,12 @@ This **IT Asset Management System** is designed to help businesses streamline th
 ### Steps to Run the Project Locally
 1. Clone this repository:
    ```bash
-   git clone https://github.com/yourusername/IT-Asset-Management-System.git
+   git clone https://github.com/Smriti2303/IT-Asset-Management-system.git
+cd IT-Asset-Management-system
+```
+
+Legacy PHP/Oracle application setup (requires a compatible Oracle connection and environment; the linked browser workbench is independent):
+
 Setup the database:
 Import the SQL scripts (database.sql) into Oracle SQL Developer to create the necessary tables.
 Configure the server:
